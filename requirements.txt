@@ -1,0 +1,14 @@
+chromadb>=0.5.5
+fastapi>=0.115.7
+langchain>=0.3.15
+openai>=1.50.0
+openai-whisper>=20231117
+Pillow>=10.4.0
+pymupdf>=1.25.2
+python-dotenv>=1.0.1
+rank-bm25>=0.2.2
+requests>=2.32.3
+sentence-transformers>=3.4.0
+tweepy>=4.14.0
+uvicorn[standard]>=0.34.0
+
